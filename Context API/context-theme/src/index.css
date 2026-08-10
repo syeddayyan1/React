@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar.light {
+  background-color: white;
+  color: black;
+}
+
+.navbar.dark {
+  background-color: #222;
+  color: white;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.home {
+  min-height: calc(100vh - 80px);
+  padding: 100px 50px;
+  text-align: center;
+}
+
+.home.light {
+  background-color: #f5f5f5;
+  color: black;
+}
+
+.home.dark {
+  background-color: #111;
+  color: white;
+}
+
+/* ```css */
+/* Hero Section */
+
+.hero {
+  min-height: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+}
+
+
+/* Features Section */
+
+.features {
+  padding: 70px 50px;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.feature-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  width: 280px;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.feature-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.feature-card p {
+  line-height: 1.6;
+}
+
+
+/* Light Theme */
+
+.home.light .hero {
+  background-color: #eaf4ff;
+}
+
+.home.light .features {
+  background-color: white;
+}
+
+.home.light .feature-card {
+  background-color: #f5f5f5;
+  color: black;
+}
+
+.home.light .about {
+  background-color: #eaf4ff;
+}
+
+
+/* Dark Theme */
+
+.home.dark .hero {
+  background-color: #181818;
+}
+
+.home.dark .features {
+  background-color: #111;
+}
+
+.home.dark .feature-card {
+  background-color: #222;
+  color: white;
+}
+
+.home.dark .about {
+  background-color: #181818;
+}
+
+
+/* About Section */
+
+.about {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.about div {
+  max-width: 700px;
+  margin: auto;
+}
+
+.about h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 1.7;
+}
